@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festivals of Nepal - Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Hamburger animation */
+        .hamburger.active .bar:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+        .hamburger.active .bar:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active .bar:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+        /* Dropdown fade-in */
+        .dropdown-menu {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        .dropdown-menu.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Link hover animation */
+        .nav-link:hover, .footer-link:hover {
+            transform: scale(1.1);
+            transition: transform 0.2s ease;
+        }
+        /* Button pulse animation */
+        .pulse:hover {
+            animation: pulse 0.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        /* Slider animation */
+        .slider {
+            position: relative;
+            overflow: hidden;
+        }
+        .slide {
+            display: none;
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+        .slide.active {
+            display: block;
+            animation: fade 1s ease-in-out;
+        }
+        @keyframes fade {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .dot {
+            cursor: pointer;
+            height: 12px;
+            width: 12px;
+            margin: 0 4px;
+            background-color: #bbb;
+            border-radius: 50%;
+            display: inline-block;
+            transition: background-color 0.3s ease;
+        }
+        .dot.active, .dot:hover {
+            background-color: #f59e0b;
+        }
+        /* Content animations */
+        .animate-fadeInUp {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        .animate-fadeInLeft {
+            animation: fadeInLeft 0.8s ease-out forwards;
+        }
+        .animate-card {
+            transition: transform 0.3s ease;
+        }
+        .animate-card:hover {
+            transform: scale(1.05);
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+    <div id="navbar"></div>
+
+    <!-- Image Slider -->
+    <div class="slider w-full">
+        <img src="images/api-himal-base-camp-trekking.jpg" class="slide active w-full h-[650px] object-cover animate-fadeInUp" alt="">
+        <img src="images/Bhai Tika.jpg" class="slide w-full h-[650px] object-cover animate-fadeInUp" alt="">
+        <img src="images/khaptad-12.jpg" class="slide w-full h-[650px] object-cover animate-fadeInUp" alt="">
+        <img src="images/kf8xpi3thrd81.jpg" class="slide w-full h-[650px] object-cover animate-fadeInUp" alt="">
+        <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex space-x-2">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </div>
+
+    <div class="container mx-auto px-6 py-8 sm:px-4 sm:py-6">
+        <!-- Festivals Section -->
+        <section class="my-8">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 animate-fadeInUp">Festivals</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp">
+                    <img src="images/Nepal-Dashin-swing.jpg" class="w-full h-48 object-cover" alt="Dashain">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Dashain</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">Dashain is Nepal’s biggest and most widely celebrated festival, symbolizing the triumph of good over evil.</p>
+                        <p class="text-sm text-gray-500 mt-2 animate-fadeInLeft">Last updated 3 mins ago</p>
+                        <a href="Dashain.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp" style="animation-delay: 0.1s;">
+                    <img src="images/Kukur (Dog) Tihar_1.jpg" class="w-full h-48 object-cover" alt="Tihar">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Tihar</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">Also known as the festival of lights, Tihar honors animals like dogs, cows, and crows in a five-day celebration.</p>
+                        <p class="text-sm text-gray-500 mt-2 animate-fadeInLeft">Last updated 3 mins ago</p>
+                        <a href="Tihar.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp" style="animation-delay: 0.2s;">
+                    <img src="images/R.jpeg" class="w-full h-48 object-cover" alt="Chhath">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Chhath Puja</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">Chhath Puja is dedicated to the Sun God and observed by offering prayers at riverbanks, often during sunrise and sunset.</p>
+                        <p class="text-sm text-gray-500 mt-2 animate-fadeInLeft">Last updated 3 mins ago</p>
+                        <a href="Chhath.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cultures Section -->
+        <section class="my-8">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 animate-fadeInUp">Cultures of Sudurpaschim Pradesh</h2>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft">Sudurpaschim Pradesh is a tapestry of diverse ethnic groups, including Tharu, Rana Tharu, and Doteli communities, each contributing to a rich cultural heritage.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp">
+                    <img src="images/tharu-women.jpg" class="w-full h-48 object-cover" alt="Tharu Culture">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Tharu Culture</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">The Tharu people are known for their vibrant folk dances, intricate mud houses, and unique festivals like Maghi.</p>
+                        <a href="TharuCulture.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp" style="animation-delay: 0.1s;">
+                    <img src="images/maxresdefault.jpg" class="w-full h-48 object-cover" alt="Deuda Dance">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Deuda Dance</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">Deuda, a traditional group dance, is performed during festivals, symbolizing unity and storytelling.</p>
+                        <a href="DeudaDance.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp" style="animation-delay: 0.2s;">
+                    <img src="images/mustang_tk_people-1624440754.jpeg" class="w-full h-48 object-cover" alt="Doteli Heritage">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Doteli Heritage</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">The Doteli community preserves its language and customs, with traditional attire and folk music.</p>
+                        <a href="DoteliHeritage.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Traditions Section -->
+        <section class="my-8">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 animate-fadeInUp">Traditions of Sudurpaschim Pradesh</h2>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft">The traditions of Sudurpaschim are deeply rooted in spirituality, community, and respect for nature.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp">
+                    <img src="images/gauraparv.jpg" class="w-full h-48 object-cover" alt="Gaura Festival">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Gaura Festival</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">Gaura celebrates Lord Shiva and Parvati with fasting, singing, and the Biruda ritual.</p>
+                        <a href="GauraFestival.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp" style="animation-delay: 0.1s;">
+                    <img src="images/Gunyo-Cholo-Dress-Nepal-696x406.jpg" class="w-full h-48 object-cover" alt="Traditional Attire">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Traditional Attire</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">Women wear colorful Gunyu-Cholo, while men don Daura-Suruwal during festivals.</p>
+                        <a href="TraditionalAttire.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp" style="animation-delay: 0.2s;">
+                    <img src="images/new-1-badimalika.jpg" class="w-full h-48 object-cover" alt="Badika Worship">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Badimalika Worship</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">Villagers worship badimalika, a local deity, for protection and prosperity.</p>
+                        <a href="BadikaWorship.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Adventures Section -->
+        <section class="my-8">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 animate-fadeInUp">Adventures in Sudurpaschim Pradesh</h2>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft">Sudurpaschim offers thrilling adventures amidst its pristine landscapes.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp">
+                    <img src="images/khaptad.jpg" class="w-full h-48 object-cover" alt="Khaptad Trek">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Khaptad National Park Trek</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">Trek through rolling meadows and sacred lakes in Khaptad.</p>
+                        <a href="KhaptadTrek.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp" style="animation-delay: 0.1s;">
+                    <img src="images/Suklaphanta-National-Park-1536x768-1-780x470.jpg" class="w-full h-48 object-cover" alt="Shuklaphanta">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Shuklaphanta Wildlife Reserve</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">Spot rare swamp deer and tigers in this biodiverse reserve.</p>
+                        <a href="Shuklaphanta.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden animate-card animate-fadeInUp" style="animation-delay: 0.2s;">
+                    <img src="images/tinywow_HimalDoc_Village-councillevelNaturalResourceManagement_Saipal_34415813_1.jpg" class="w-full h-48 object-cover" alt="Api Nampa">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold text-gray-800 animate-fadeInLeft">Api Nampa Expedition</h3>
+                        <p class="text-gray-600 animate-fadeInLeft">Climb Api and Nampa peaks for breathtaking Himalayan views.</p>
+                        <a href="ApiNampa.html" class="mt-2 inline-block bg-yellow-500 text-white px-4 py-2 rounded hover:bg-yellow-600 animate-fadeInLeft">Know More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="nav.js"></script>
+    <script src="footer.js"></script>
+    <script>
+        // Image Slider JavaScript
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.dot');
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+                dots[i].classList.toggle('active', i === index);
+            });
+            currentSlide = index;
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % slides.length;
+            showSlide(currentSlide);
+        }
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => showSlide(index));
+        });
+
+        setInterval(nextSlide, 5000); // Auto-slide every 5 seconds
+    </script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Api Nampa Expedition - Festivals of Nepal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Hamburger animation */
+        .hamburger.active .bar:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+        .hamburger.active .bar:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active .bar:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+        /* Dropdown fade-in */
+        .dropdown-menu {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        .dropdown-menu.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Link hover animation */
+        .nav-link:hover, .footer-link:hover {
+            transform: scale(1.1);
+            transition: transform 0.2s ease;
+        }
+        /* Button pulse animation */
+        .pulse:hover {
+            animation: pulse 0.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        /* Content animations */
+        .animate-fadeInUp {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        .animate-fadeInLeft {
+            animation: fadeInLeft 0.8s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+    <div id="navbar"></div>
+
+    <div class="container mx-auto px-6 py-8 sm:px-4 sm:py-6">
+        <section class="my-8">
+            <img src="images/tinywow_HimalDoc_Village-councillevelNaturalResourceManagement_Saipal_34415813_1.jpg" class="w-full h-[650px] object-cover rounded-lg mb-6 animate-fadeInUp" alt="Api Nampa Expedition">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 animate-fadeInUp">Api Nampa Expedition</h2>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft">The Api Nampa Expedition in Sudurpaschim Pradesh is a challenging mountaineering adventure, targeting the majestic Api and Nampa peaks in the Himalayas.</p>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft" style="animation-delay: 0.1s;">Trekkers and climbers traverse rugged terrains, passing through remote villages and pristine alpine landscapes. The expedition offers breathtaking views of snow-capped peaks and deep valleys.</p>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft" style="animation-delay: 0.2s;">Guided by experienced Sherpas, the journey requires physical endurance and preparation, making it ideal for seasoned adventurers seeking a thrilling experience.</p>
+            <p class="text-gray-600 animate-fadeInLeft" style="animation-delay: 0.3s;">Embark on the Api Nampa Expedition to conquer these iconic peaks and immerse yourself in the raw beauty of Nepal’s far-western region.</p>
+        </section>
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="nav.js"></script>
+    <script src="footer.js"></script>
+</body>
+</html>

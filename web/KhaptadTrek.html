@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khaptad National Park Trek - Festivals of Nepal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Hamburger animation */
+        .hamburger.active .bar:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+        .hamburger.active .bar:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active .bar:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+        /* Dropdown fade-in */
+        .dropdown-menu {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        .dropdown-menu.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Link hover animation */
+        .nav-link:hover, .footer-link:hover {
+            transform: scale(1.1);
+            transition: transform 0.2s ease;
+        }
+        /* Button pulse animation */
+        .pulse:hover {
+            animation: pulse 0.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        /* Content animations */
+        .animate-fadeInUp {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        .animate-fadeInLeft {
+            animation: fadeInLeft 0.8s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+    <div id="navbar"></div>
+
+    <div class="container mx-auto px-6 py-8 sm:px-4 sm:py-6">
+        <section class="my-8">
+            <img src="images/khaptad.jpg" class="w-full h-[650px] object-cover rounded-lg mb-6 animate-fadeInUp" alt="Khaptad National Park">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 animate-fadeInUp">Khaptad National Park Trek</h2>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft">The Khaptad National Park Trek in Sudurpaschim Pradesh offers a serene journey through rolling meadows, dense forests, and sacred lakes.</p>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft" style="animation-delay: 0.1s;">Trekkers can explore the park’s diverse flora and fauna, including rare orchids and Himalayan wildlife, while enjoying panoramic views.</p>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft" style="animation-delay: 0.2s;">The trek includes visits to spiritual sites like the Khaptad Baba Ashram and sacred lakes, blending adventure with cultural immersion.</p>
+            <p class="text-gray-600 animate-fadeInLeft" style="animation-delay: 0.3s;">Embark on this trek to experience the untouched beauty and tranquility of one of Nepal’s hidden gems.</p>
+        </section>
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="nav.js"></script>
+    <script src="footer.js"></script>
+</body>
+</html>

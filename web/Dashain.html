@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashain - Festivals of Nepal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Hamburger animation */
+        .hamburger.active .bar:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+        .hamburger.active .bar:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active .bar:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+        /* Dropdown fade-in */
+        .dropdown-menu {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        .dropdown-menu.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Link hover animation */
+        .nav-link:hover, .footer-link:hover {
+            transform: scale(1.1);
+            transition: transform 0.2s ease;
+        }
+        /* Button pulse animation */
+        .pulse:hover {
+            animation: pulse 0.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        /* Content animations */
+        .animate-fadeInUp {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        .animate-fadeInLeft {
+            animation: fadeInLeft 0.8s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+    <div id="navbar"></div>
+
+    <div class="container mx-auto px-6 py-8 sm:px-4 sm:py-6">
+        <section class="my-8">
+            <img src="images/dashain.jpg" class="w-full h-[650px] object-cover rounded-lg mb-6 animate-fadeInUp" alt="Dashain Celebration">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 animate-fadeInUp">Dashain: Nepal’s Greatest Festival</h2>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft">This is the longest Hindu festival in Nepal, traditionally celebrated for two weeks with prayers and offerings to Durga, the Universal Mother Goddess. The great harvest festival of Nepal, Dashain is a time for family reunions, exchange of gifts and blessings, and elaborate pujas. Dashain honors the Goddess Durga, who was created out of the shakti or energy of all the gods, armed with weapons from each of them.</p>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft" style="animation-delay: 0.1s;">Goddess Durga, symbolizing valor and prowess, is worshipped and offered sacrifices to ensure the devotees' progress and prosperity. During the first ten days, pilgrims flock to various river confluences early in the morning and sacred shrines in the evening. Ghatasthapana, Phool Pati, Mahaastami, Nawami and Vijaya Dashami are the series of the events under Dashain each marked with a different set of rituals.</p>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft" style="animation-delay: 0.2s;">During Dashain, men and women in their fineries visit their elders to seek tika (a dab of red vermilion mixed with yogurt and rice) accompanied by blessings. Sword processions (Paayaa) are also held in various part of the Kathmandu Valley. A large number of animals are officially sacrificed at Hanuman Dhoka during Nawami which is attended by officials, invitees and visitors.</p>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft" style="animation-delay: 0.3s;">During the ninth day, the Taleju Temple which is normally out of bounds is also open to the public. The last day, known as Kojagrat Purnima, is the full moon. New clothes, home visits, grand feasts, kite flying and village swings are the highlights of Dashain. Around this time the population of Kathmandu is greatly reduced as many head home to various parts of the country.</p>
+            <p class="text-gray-600 animate-fadeInLeft" style="animation-delay: 0.4s;">On the tenth day known as Tika, people are seen moving around with their foreheads covered with rice tika, wearing new clothes. There is much feasting as people visit relatives’ homes to receive tika and blessings.</p>
+        </section>
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="nav.js"></script>
+    <script src="footer.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Festivals of Nepal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Hamburger animation */
+        .hamburger.active .bar:nth-child(1) {
+            transform: translateY(8px) rotate(45deg);
+        }
+        .hamburger.active .bar:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active .bar:nth-child(3) {
+            transform: translateY(-8px) rotate(-45deg);
+        }
+        /* Dropdown fade-in */
+        .dropdown-menu {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        .dropdown-menu.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Link hover animation */
+        .nav-link:hover, .footer-link:hover {
+            transform: scale(1.1);
+            transition: transform 0.2s ease;
+        }
+        /* Button pulse animation */
+        .pulse:hover {
+            animation: pulse 0.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        /* Content animations */
+        .animate-fadeInUp {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        .animate-fadeInLeft {
+            animation: fadeInLeft 0.8s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInLeft {
+            from { opacity: 0; transform: translateX(-20px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+    <div id="navbar"></div>
+
+    <div class="container mx-auto px-6 py-8 sm:px-4 sm:py-6">
+        <section class="my-8">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800 animate-fadeInUp">Privacy Policy</h2>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft">At Festivals of Nepal, we are committed to protecting your privacy. This Privacy Policy outlines how we collect, use, and safeguard your personal information when you visit our website.</p>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft" style="animation-delay: 0.1s;">We may collect personal information such as your name and email address when you submit feedback through our contact form. This information is used solely to improve our services and will not be shared with third parties without your consent.</p>
+            <p class="text-gray-600 mb-6 animate-fadeInLeft" style="animation-delay: 0.2s;">Our website uses cookies to enhance your browsing experience. You can opt out of cookies through your browser settings, but this may affect site functionality.</p>
+            <p class="text-gray-600 animate-fadeInLeft" style="animation-delay: 0.3s;">For any questions regarding our privacy practices, please contact us at info@festivalsofnepal.com.</p>
+        </section>
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="nav.js"></script>
+    <script src="footer.js"></script>
+</body>
+</html>
